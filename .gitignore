@@ -32,6 +32,7 @@ htmlcov/
 
 # Project-specific data (large)
 data/raw/*.parquet
+data/raw/*.sha256
 data/processed/*
 *.duckdb
 *.duckdb.wal
