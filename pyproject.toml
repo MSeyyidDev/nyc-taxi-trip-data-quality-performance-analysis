@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nyc-taxi-trip-data-quality-performance-analysis"
+version = "0.1.0"
+description = "Data quality and performance analysis of NYC Yellow Taxi 2024-01 with DuckDB + Parquet"
+authors = [{ name = "Seyyid Sahin" }]
+license = { text = "MIT" }
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
