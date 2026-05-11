@@ -15,6 +15,18 @@ that the test suite parses and executes end-to-end.
 
 ---
 
+## Recruiter skim
+
+| Item | Detail |
+|---|---|
+| Dataset | NYC Yellow Taxi January 2024 trip records |
+| Scope | 2.96M trips in the full Parquet file plus committed 5k-row CI sample |
+| Tools | DuckDB, SQL, Parquet, Python, Pandas, Matplotlib, pytest |
+| Main signal | Direct Parquet analytics with quality rules that remove 7.0% of rows |
+| Best artifacts | [`sql/analysis_queries.sql`](sql/analysis_queries.sql), [`sql/quality_checks.sql`](sql/quality_checks.sql), [`reports/data_quality_report.md`](reports/data_quality_report.md), [`reports/figures/`](reports/figures/) |
+
+---
+
 ## TL;DR — what this project actually shows
 
 - **2.96 M trips** ingested directly from a 47.6 MB Parquet file.
